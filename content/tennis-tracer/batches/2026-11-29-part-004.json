@@ -1,0 +1,25 @@
+{
+  "day": "2026-11-29",
+  "target": 1,
+  "daily_target": 2000,
+  "sequence": 4,
+  "source_kind": "semrush_keywords",
+  "base_commit": "3ca73d22c4c6b608708d6cb7386015f6a6eb73af",
+  "pages": [
+    {
+      "keyword": "cedrik stebe",
+      "normalized": "cedrik stebe",
+      "url": "https://acecut.goswie.com/tennis-tracer/cedrik-stebe",
+      "evidence_url": "https://www.tennisabstract.com/cgi-bin/player-classic.cgi?p=105649/Cedrik-Marcel-Stebe&f=ACareerqq&q=JakubNicod",
+      "demand_url": "https://www.tennisabstract.com/cgi-bin/player-classic.cgi?p=105649/Cedrik-Marcel-Stebe&f=ACareerqq&q=JakubNicod",
+      "volume": 390.0,
+      "kd": 26.0,
+      "metric_timestamp": "2026-09-28",
+      "source_sha256": "68b895d588dd5e6503e89b76b177a9460f729cae1d56d1000ba993e68f91557e",
+      "source_path": "/data/swi-algo/Swi-App-Factory/Acecut/production/keyword-expansion/runs/20261124T074245Z/exports/tennisabstract.com-organic.Positions-us-20261123-2026-11-24T07_42_44Z-kd22-30.csv",
+      "sha256": "7d2eb37c4e2766c2c0e11667ccbad973038ea787ae92098b0a30b404a9ab3bc9",
+      "evidence_path": "/data/swi-algo/Swi-IP-Config/swie-app-mac/data/tracer-daily-acecut/source-cache/f0e3c3df098f4b05167cc851233f3422883839c63c659fa7438266861e2964a8.json",
+      "evidence_sha256": "460b55b0a036ec7749e1b3acddc0b10cac8eadeb805ebec5018d745d7932a78c"
+    }
+  ]
+}
