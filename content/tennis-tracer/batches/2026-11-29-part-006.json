@@ -1,0 +1,25 @@
+{
+  "day": "2026-11-29",
+  "target": 1,
+  "daily_target": 2000,
+  "sequence": 6,
+  "source_kind": "semrush_keywords",
+  "base_commit": "2abd5be48d60c679c547f024de820bd1a03a5443",
+  "pages": [
+    {
+      "keyword": "gabriel ghetu",
+      "normalized": "gabriel ghetu",
+      "url": "https://acecut.goswie.com/tennis-tracer/gabriel-ghetu",
+      "evidence_url": "https://www.tennisabstract.com/cgi-bin/player-classic.cgi?p=212244/Gabriel-Ghetu&f=ACareerqq&q=BartoszWojnar",
+      "demand_url": "https://www.tennisabstract.com/cgi-bin/player-classic.cgi?p=212244/Gabriel-Ghetu&f=ACareerqq&q=BartoszWojnar",
+      "volume": 480.0,
+      "kd": 18.0,
+      "metric_timestamp": "2026-10-23",
+      "source_sha256": "e42c5b41e55552fadae5c1e586cbc85db27b6f862f600f170d99255dbbc66f44",
+      "source_path": "/data/swi-algo/Swi-App-Factory/Acecut/production/keyword-expansion/runs/20261124T074245Z/exports/tennisabstract.com-organic.Positions-us-20261123-2026-11-24T07_42_44Z-kd15-22.csv",
+      "sha256": "5ee5b504a6e94456a9bc609846875c24cfc802e7b9fec29b4d70cfc62629bf52",
+      "evidence_path": "/data/swi-algo/Swi-IP-Config/swie-app-mac/data/tracer-daily-acecut/source-cache/157d47953272cf8eeffabd7c62c5027940ffcdc3f5c5f45bb8f277694e8c9ca3.json",
+      "evidence_sha256": "5b573cb19ee026386f547f985cde6293fb9c0ddb8c0e1417a1294ec9928cd3b3"
+    }
+  ]
+}
