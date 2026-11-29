@@ -1,0 +1,25 @@
+{
+  "day": "2026-11-29",
+  "target": 1,
+  "daily_target": 2000,
+  "sequence": 8,
+  "source_kind": "semrush_keywords",
+  "base_commit": "d2d5de2cd0ce8674d4953f0480eb286338d4a2a4",
+  "pages": [
+    {
+      "keyword": "édouard roger-vasselin",
+      "normalized": "édouard roger-vasselin",
+      "url": "https://acecut.goswie.com/tennis-tracer/douard-roger-vasselin",
+      "evidence_url": "https://www.tennisabstract.com/cgi-bin/player.cgi?p=EdouardRogerVasselin",
+      "demand_url": "https://www.tennisabstract.com/cgi-bin/player.cgi?p=EdouardRogerVasselin",
+      "volume": 480.0,
+      "kd": 28.0,
+      "metric_timestamp": "2026-09-16",
+      "source_sha256": "68b895d588dd5e6503e89b76b177a9460f729cae1d56d1000ba993e68f91557e",
+      "source_path": "/data/swi-algo/Swi-App-Factory/Acecut/production/keyword-expansion/runs/20261124T074245Z/exports/tennisabstract.com-organic.Positions-us-20261123-2026-11-24T07_42_44Z-kd22-30.csv",
+      "sha256": "24cc0c6d5aee65327c1f17dd5b12622ff420912813fd9776cbd1a3f5e25ffb43",
+      "evidence_path": "/data/swi-algo/Swi-IP-Config/swie-app-mac/data/tracer-daily-acecut/source-cache/3fd2f07fc8059d9f2d01e9bda06555d1a2d8e74a788a3dd03212fc9089c894e1.json",
+      "evidence_sha256": "58c4a0b5e87534f6b848700b510b0a05e78f3736ca53ca5f2d35fd21518a3d84"
+    }
+  ]
+}
