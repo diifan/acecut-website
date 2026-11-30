@@ -1,0 +1,40 @@
+{
+  "day": "2026-11-30",
+  "target": 2,
+  "daily_target": 2000,
+  "sequence": 3,
+  "source_kind": "semrush_keywords",
+  "base_commit": "42efe18c2c7c01e613fefba7f1333cda69028cc4",
+  "pages": [
+    {
+      "keyword": "nastasja schunk",
+      "normalized": "nastasja schunk",
+      "url": "https://acecut.goswie.com/tennis-tracer/nastasja-schunk",
+      "evidence_url": "https://www.tennisabstract.com/cgi-bin/player.cgi?p=NastasjaMarianaSchunk",
+      "demand_url": "https://www.tennisabstract.com/cgi-bin/player.cgi?p=NastasjaMarianaSchunk",
+      "volume": 390.0,
+      "kd": 20.0,
+      "metric_timestamp": "2026-09-16",
+      "source_sha256": "e42c5b41e55552fadae5c1e586cbc85db27b6f862f600f170d99255dbbc66f44",
+      "source_path": "/data/swi-algo/Swi-App-Factory/Acecut/production/keyword-expansion/runs/20261124T074245Z/exports/tennisabstract.com-organic.Positions-us-20261123-2026-11-24T07_42_44Z-kd15-22.csv",
+      "sha256": "8e21da7f6b57d9ac9c8b8b0f4e67cfc2f995c6e780a0da6650a4c06b7b3bcaf6",
+      "evidence_path": "/data/swi-algo/Swi-IP-Config/swie-app-mac/data/tracer-daily-acecut/source-cache/6ef4f4001b9267ac60c7da87f9bc0197e8dbe729518f1c71ec8011cdbfded115.json",
+      "evidence_sha256": "62202a00762a65e252ddbc8b4584ee4ba34e27c5a0be59f4ca01e040569d4ad7"
+    },
+    {
+      "keyword": "j trotter",
+      "normalized": "j trotter",
+      "url": "https://acecut.goswie.com/tennis-tracer/j-trotter",
+      "evidence_url": "https://www.tennisabstract.com/cgi-bin/player.cgi?p=JamesTrotter",
+      "demand_url": "https://www.tennisabstract.com/cgi-bin/player.cgi?p=JamesTrotter",
+      "volume": 110.0,
+      "kd": 22.0,
+      "metric_timestamp": "2026-11-02",
+      "source_sha256": "68b895d588dd5e6503e89b76b177a9460f729cae1d56d1000ba993e68f91557e",
+      "source_path": "/data/swi-algo/Swi-App-Factory/Acecut/production/keyword-expansion/runs/20261124T074245Z/exports/tennisabstract.com-organic.Positions-us-20261123-2026-11-24T07_42_44Z-kd22-30.csv",
+      "sha256": "b9823eb0abdcabeaed1b03a5bc3e9ac14bef654630d45b70555032ceebe9b685",
+      "evidence_path": "/data/swi-algo/Swi-IP-Config/swie-app-mac/data/tracer-daily-acecut/source-cache/d28fd9e83d82777def9cc5c759d88f7808ffec1527034e050193ebcb0957db8e.json",
+      "evidence_sha256": "3f32e802bb69aacf628acebb159395124d2c79d12ea2879e4159ac67e67d033f"
+    }
+  ]
+}
