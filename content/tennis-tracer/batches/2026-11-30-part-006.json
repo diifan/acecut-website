@@ -1,0 +1,25 @@
+{
+  "day": "2026-11-30",
+  "target": 1,
+  "daily_target": 2000,
+  "sequence": 6,
+  "source_kind": "semrush_keywords",
+  "base_commit": "f04cef4dd918e23573ea0094005af87cfd38f770",
+  "pages": [
+    {
+      "keyword": "olukayode alafia damina ayeni",
+      "normalized": "olukayode alafia damina ayeni",
+      "url": "https://acecut.goswie.com/tennis-tracer/olukayode-alafia-damina-ayeni",
+      "evidence_url": "https://www.tennisabstract.com/cgi-bin/player-classic.cgi?p=200366/Olukayode-Alafia-Damina-Ayeni&f=ACareerqq&q=MaciejRajski",
+      "demand_url": "https://www.tennisabstract.com/cgi-bin/player-classic.cgi?p=200366/Olukayode-Alafia-Damina-Ayeni&f=ACareerqq&q=MaciejRajski",
+      "volume": 320.0,
+      "kd": 19.0,
+      "metric_timestamp": "2026-10-14",
+      "source_sha256": "e42c5b41e55552fadae5c1e586cbc85db27b6f862f600f170d99255dbbc66f44",
+      "source_path": "/data/swi-algo/Swi-App-Factory/Acecut/production/keyword-expansion/runs/20261124T074245Z/exports/tennisabstract.com-organic.Positions-us-20261123-2026-11-24T07_42_44Z-kd15-22.csv",
+      "sha256": "ab450dd8a5ff46908348a7ced5234e0e8f554376c2e77af2319b1404649e1120",
+      "evidence_path": "/data/swi-algo/Swi-IP-Config/swie-app-mac/data/tracer-daily-acecut/source-cache/7e7251712a419122d3a2ac6a92937be3c787c24f2e2c82922cfc54d704ad26ce.json",
+      "evidence_sha256": "c094061091794635f423307db001a2a38d412087c254b68e3f92f7d611bdf0ab"
+    }
+  ]
+}
