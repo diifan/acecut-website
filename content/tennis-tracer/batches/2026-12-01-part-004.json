@@ -1,0 +1,25 @@
+{
+  "day": "2026-12-01",
+  "target": 1,
+  "daily_target": 2000,
+  "sequence": 4,
+  "source_kind": "semrush_keywords",
+  "base_commit": "4009446d47f99d4df13466d0cede1bc0aa638922",
+  "pages": [
+    {
+      "keyword": "mario gonzalez fernandez",
+      "normalized": "mario gonzalez fernandez",
+      "url": "https://acecut.goswie.com/tennis-tracer/mario-gonzalez-fernandez",
+      "evidence_url": "https://www.tennisabstract.com/cgi-bin/player-classic.cgi?p=208605/Mario-Gonzalez-Fernandez&f=ACareerqq&q=IvanMarreroCurbelo",
+      "demand_url": "https://www.tennisabstract.com/cgi-bin/player-classic.cgi?p=208605/Mario-Gonzalez-Fernandez&f=ACareerqq&q=IvanMarreroCurbelo",
+      "volume": 260.0,
+      "kd": 22.0,
+      "metric_timestamp": "2026-10-18",
+      "source_sha256": "68b895d588dd5e6503e89b76b177a9460f729cae1d56d1000ba993e68f91557e",
+      "source_path": "/data/swi-algo/Swi-App-Factory/Acecut/production/keyword-expansion/runs/20261124T074245Z/exports/tennisabstract.com-organic.Positions-us-20261123-2026-11-24T07_42_44Z-kd22-30.csv",
+      "sha256": "d681d98edb1d28056b83002a1777bd599f14dc1fecfc01052aa8e12d82bb83c7",
+      "evidence_path": "/data/swi-algo/Swi-IP-Config/swie-app-mac/data/tracer-daily-acecut/source-cache/7ece918ca2b4c5d951c6297c07d5b7b1215c15c39a0c15c57b186fff809c6101.json",
+      "evidence_sha256": "237963cfb1e325f01a9a6a526059b5562c690186629ce76360d553527277d8be"
+    }
+  ]
+}
