@@ -1,0 +1,25 @@
+{
+  "day": "2026-12-01",
+  "target": 1,
+  "daily_target": 2000,
+  "sequence": 3,
+  "source_kind": "semrush_keywords",
+  "base_commit": "d1c2f8d3d64268d670054ef59334a495d8ff80ab",
+  "pages": [
+    {
+      "keyword": "cyril vandermeersch",
+      "normalized": "cyril vandermeersch",
+      "url": "https://acecut.goswie.com/tennis-tracer/cyril-vandermeersch",
+      "evidence_url": "https://www.tennisabstract.com/cgi-bin/player-classic.cgi?p=207200/Cyril-Vandermeersch&f=ACareerqq&q=AndreaBolla",
+      "demand_url": "https://www.tennisabstract.com/cgi-bin/player-classic.cgi?p=207200/Cyril-Vandermeersch&f=ACareerqq&q=AndreaBolla",
+      "volume": 260.0,
+      "kd": 16.0,
+      "metric_timestamp": "2026-10-19",
+      "source_sha256": "e42c5b41e55552fadae5c1e586cbc85db27b6f862f600f170d99255dbbc66f44",
+      "source_path": "/data/swi-algo/Swi-App-Factory/Acecut/production/keyword-expansion/runs/20261124T074245Z/exports/tennisabstract.com-organic.Positions-us-20261123-2026-11-24T07_42_44Z-kd15-22.csv",
+      "sha256": "f4cb9111d42ec72298ee2ee696c75fa8b5ff91368938750420a90ad5b0c523b0",
+      "evidence_path": "/data/swi-algo/Swi-IP-Config/swie-app-mac/data/tracer-daily-acecut/source-cache/9ccb4ada94af226924e301f1c1aa21897b9f5e200e6d1b84f35f0db12d4815d8.json",
+      "evidence_sha256": "09d53545cad723f65be94e7d6305a8d0cef9b56d5a9405e0983755f0d035f4ab"
+    }
+  ]
+}
