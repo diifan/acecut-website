@@ -1,0 +1,25 @@
+{
+  "day": "2026-12-01",
+  "target": 1,
+  "daily_target": 2000,
+  "sequence": 6,
+  "source_kind": "semrush_keywords",
+  "base_commit": "cda0dc3faa58c01e79143635fda25129f494bed9",
+  "pages": [
+    {
+      "keyword": "pablo martinez gomez",
+      "normalized": "pablo martinez gomez",
+      "url": "https://acecut.goswie.com/tennis-tracer/pablo-martinez-gomez",
+      "evidence_url": "https://www.tennisabstract.com/cgi-bin/player-classic.cgi?p=212104/Pablo-Martinez-Gomez&f=ACareerqq&q=IgnacioParisca",
+      "demand_url": "https://www.tennisabstract.com/cgi-bin/player-classic.cgi?p=212104/Pablo-Martinez-Gomez&f=ACareerqq&q=IgnacioParisca",
+      "volume": 260.0,
+      "kd": 15.0,
+      "metric_timestamp": "2026-10-14",
+      "source_sha256": "e42c5b41e55552fadae5c1e586cbc85db27b6f862f600f170d99255dbbc66f44",
+      "source_path": "/data/swi-algo/Swi-App-Factory/Acecut/production/keyword-expansion/runs/20261124T074245Z/exports/tennisabstract.com-organic.Positions-us-20261123-2026-11-24T07_42_44Z-kd15-22.csv",
+      "sha256": "1bc73fd3061ebb16429192a104b2fd30627e1d648d8b22245d9af8b5724376b9",
+      "evidence_path": "/data/swi-algo/Swi-IP-Config/swie-app-mac/data/tracer-daily-acecut/source-cache/b548a2fae03c36be61ef1a37dbecf0ec02ef4bd2cb12f6575cd68cbc82670495.json",
+      "evidence_sha256": "7448a039966754d7048f0ac18857a0c5421948996dba3a441a81e08c0239ee6b"
+    }
+  ]
+}
