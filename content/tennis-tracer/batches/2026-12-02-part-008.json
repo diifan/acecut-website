@@ -1,0 +1,25 @@
+{
+  "day": "2026-12-02",
+  "target": 1,
+  "daily_target": 2000,
+  "sequence": 8,
+  "source_kind": "semrush_keywords",
+  "base_commit": "4c3ab826d504d01ee79714a60083e30e753d071e",
+  "pages": [
+    {
+      "keyword": "aleksa ciric",
+      "normalized": "aleksa ciric",
+      "url": "https://acecut.goswie.com/tennis-tracer/aleksa-ciric",
+      "evidence_url": "https://www.tennisabstract.com/cgi-bin/player-classic.cgi?p=208237/Aleksa-Ciric&f=ACareerqq&q=FelipeDeDios",
+      "demand_url": "https://www.tennisabstract.com/cgi-bin/player-classic.cgi?p=208237/Aleksa-Ciric&f=ACareerqq&q=FelipeDeDios",
+      "volume": 210.0,
+      "kd": 15.0,
+      "metric_timestamp": "2026-10-08",
+      "source_sha256": "e42c5b41e55552fadae5c1e586cbc85db27b6f862f600f170d99255dbbc66f44",
+      "source_path": "/data/swi-algo/Swi-App-Factory/Acecut/production/keyword-expansion/runs/20261124T074245Z/exports/tennisabstract.com-organic.Positions-us-20261123-2026-11-24T07_42_44Z-kd15-22.csv",
+      "sha256": "04f5de3992bfe983f50ddf239541ba3a200ea0a2c143cd9eb3bc2e826c3dfda4",
+      "evidence_path": "/data/swi-algo/Swi-IP-Config/swie-app-mac/data/tracer-daily-acecut/source-cache/7248e7187a1a215c29c6203802bd52c20ac72cf4580486064ad82d6c815c5914.json",
+      "evidence_sha256": "bea66d6b808a8bbc5546a08ecd75284b8a628a6f5871e0ec983852856afbf16d"
+    }
+  ]
+}
