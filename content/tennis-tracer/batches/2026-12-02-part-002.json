@@ -1,0 +1,40 @@
+{
+  "day": "2026-12-02",
+  "target": 2,
+  "daily_target": 2000,
+  "sequence": 2,
+  "source_kind": "semrush_keywords",
+  "base_commit": "d2fb46cac1252e0a341fdf0ef0e4fe05b967b31c",
+  "pages": [
+    {
+      "keyword": "dhoe",
+      "normalized": "dhoe",
+      "url": "https://acecut.goswie.com/tennis-tracer/dhoe",
+      "evidence_url": "https://www.tennisabstract.com/cgi-bin/player-classic.cgi?p=133603/Benjamin-Dhoe&f=ACareerqqDBelgium_F10qq",
+      "demand_url": "https://www.tennisabstract.com/cgi-bin/player-classic.cgi?p=133603/Benjamin-Dhoe&f=ACareerqqDBelgium_F10qq",
+      "volume": 210.0,
+      "kd": 18.0,
+      "metric_timestamp": "2026-09-21",
+      "source_sha256": "e42c5b41e55552fadae5c1e586cbc85db27b6f862f600f170d99255dbbc66f44",
+      "source_path": "/data/swi-algo/Swi-App-Factory/Acecut/production/keyword-expansion/runs/20261124T074245Z/exports/tennisabstract.com-organic.Positions-us-20261123-2026-11-24T07_42_44Z-kd15-22.csv",
+      "sha256": "de78ffa12f1896af144cbd5e18e01a7848985add9c069bc25b4b7d2bd0d622cc",
+      "evidence_path": "/data/swi-algo/Swi-IP-Config/swie-app-mac/data/tracer-daily-acecut/source-cache/c15e1a90265ec27b4da74cd546870213f3fb9bc26eba08ab3bee481712888380.json",
+      "evidence_sha256": "9809817a8f39ed8e3a2b9cca0fcfe11021c76aeb755121ac2f05165a901fe250"
+    },
+    {
+      "keyword": "jacob brumm",
+      "normalized": "jacob brumm",
+      "url": "https://acecut.goswie.com/tennis-tracer/jacob-brumm",
+      "evidence_url": "https://www.tennisabstract.com/cgi-bin/player-classic.cgi?p=134276/Jacob-Brumm&f=ACareerqq&q=BrandonPerez",
+      "demand_url": "https://www.tennisabstract.com/cgi-bin/player-classic.cgi?p=134276/Jacob-Brumm&f=ACareerqq&q=BrandonPerez",
+      "volume": 210.0,
+      "kd": 15.0,
+      "metric_timestamp": "2026-11-15",
+      "source_sha256": "e42c5b41e55552fadae5c1e586cbc85db27b6f862f600f170d99255dbbc66f44",
+      "source_path": "/data/swi-algo/Swi-App-Factory/Acecut/production/keyword-expansion/runs/20261124T074245Z/exports/tennisabstract.com-organic.Positions-us-20261123-2026-11-24T07_42_44Z-kd15-22.csv",
+      "sha256": "9568b7361e5151a0679a8f3aba7fa5796663dffe70c33ffc06a3162b0df6e655",
+      "evidence_path": "/data/swi-algo/Swi-IP-Config/swie-app-mac/data/tracer-daily-acecut/source-cache/277fcfdffddcf15f02e0b093d06f48539db9ff28e37543da9450b13ddae1f7d7.json",
+      "evidence_sha256": "193b09fb5dde7b9e5231354edb0452d0cb008f5ec32067e7e96c5a55736b7d00"
+    }
+  ]
+}
