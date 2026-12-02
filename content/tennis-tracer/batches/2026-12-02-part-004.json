@@ -1,0 +1,25 @@
+{
+  "day": "2026-12-02",
+  "target": 1,
+  "daily_target": 2000,
+  "sequence": 4,
+  "source_kind": "semrush_keywords",
+  "base_commit": "6221ddbc117d792559a005d43d7b570379ef5d3b",
+  "pages": [
+    {
+      "keyword": "federico iannaccone",
+      "normalized": "federico iannaccone",
+      "url": "https://acecut.goswie.com/tennis-tracer/federico-iannaccone",
+      "evidence_url": "https://www.tennisabstract.com/cgi-bin/player-classic.cgi?p=200713/Federico-Iannaccone&f=ACareerqq&q=AndreaPaolini",
+      "demand_url": "https://www.tennisabstract.com/cgi-bin/player-classic.cgi?p=200713/Federico-Iannaccone&f=ACareerqq&q=AndreaPaolini",
+      "volume": 210.0,
+      "kd": 12.0,
+      "metric_timestamp": "2026-10-03",
+      "source_sha256": "2192dde26bee71c926768dc784240e2eb10ceae8b1ae8bba2f7497417e6390e4",
+      "source_path": "/data/swi-algo/Swi-App-Factory/Acecut/production/keyword-expansion/runs/20261124T074245Z/exports/tennisabstract.com-organic.Positions-us-20261123-2026-11-24T07_42_44Z-kd0-15.csv",
+      "sha256": "675902368aee295993722b8e1a433b1dab5b4d4f2a6c46d067838b9f43fb269e",
+      "evidence_path": "/data/swi-algo/Swi-IP-Config/swie-app-mac/data/tracer-daily-acecut/source-cache/c6a55f4e3c07ca9153af44a4222d33416d2eef9360a7e30e5ae6ee7e927ec587.json",
+      "evidence_sha256": "4f7d31ebb44b5738b89e792da25ff8f37ea29fc43f81429d9f52c6beeb473a55"
+    }
+  ]
+}
