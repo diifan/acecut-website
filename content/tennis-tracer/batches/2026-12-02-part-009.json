@@ -1,0 +1,40 @@
+{
+  "day": "2026-12-02",
+  "target": 2,
+  "daily_target": 2000,
+  "sequence": 9,
+  "source_kind": "semrush_keywords",
+  "base_commit": "db16ce764cc94045905fa53c68e2a273611cc800",
+  "pages": [
+    {
+      "keyword": "d wassermann tennis",
+      "normalized": "d wassermann tennis",
+      "url": "https://acecut.goswie.com/tennis-tracer/d-wassermann-tennis",
+      "evidence_url": "https://www.tennisabstract.com/cgi-bin/player-classic.cgi?p=208334/Deney-Wassermann&f=ACareerqq&q=JanKlimas",
+      "demand_url": "https://www.tennisabstract.com/cgi-bin/player-classic.cgi?p=208334/Deney-Wassermann&f=ACareerqq&q=JanKlimas",
+      "volume": 210.0,
+      "kd": 13.0,
+      "metric_timestamp": "2026-11-18",
+      "source_sha256": "2192dde26bee71c926768dc784240e2eb10ceae8b1ae8bba2f7497417e6390e4",
+      "source_path": "/data/swi-algo/Swi-App-Factory/Acecut/production/keyword-expansion/runs/20261124T074245Z/exports/tennisabstract.com-organic.Positions-us-20261123-2026-11-24T07_42_44Z-kd0-15.csv",
+      "sha256": "51f505541c41c068156a185e6a0c72472ab3c933bbc6c2a944e7e26fbb43d381",
+      "evidence_path": "/data/swi-algo/Swi-IP-Config/swie-app-mac/data/tracer-daily-acecut/source-cache/ff7d1a4663f1097c84252e90af46a789a3d269356e5f1b0984fbac110922fc66.json",
+      "evidence_sha256": "096f49feaa0a5ded8d8aed8b5bf431f094ff272437aa89c07b1f76d66f3f3097"
+    },
+    {
+      "keyword": "giovanni mpetshi perricard ranking",
+      "normalized": "giovanni mpetshi perricard ranking",
+      "url": "https://acecut.goswie.com/tennis-tracer/giovanni-mpetshi-perricard-ranking",
+      "evidence_url": "https://www.tennisabstract.com/cgi-bin/player-classic.cgi?p=208659/Giovanni-Mpetshi-Perricard&f=ACareerqq&q=MatteoMartineau",
+      "demand_url": "https://www.tennisabstract.com/cgi-bin/player-classic.cgi?p=208659/Giovanni-Mpetshi-Perricard&f=ACareerqq&q=MatteoMartineau",
+      "volume": 210.0,
+      "kd": 24.0,
+      "metric_timestamp": "2026-11-17",
+      "source_sha256": "68b895d588dd5e6503e89b76b177a9460f729cae1d56d1000ba993e68f91557e",
+      "source_path": "/data/swi-algo/Swi-App-Factory/Acecut/production/keyword-expansion/runs/20261124T074245Z/exports/tennisabstract.com-organic.Positions-us-20261123-2026-11-24T07_42_44Z-kd22-30.csv",
+      "sha256": "4485f0e3525844790e1b131e8cf3827a19308ea22e971f957564a6b3f3dcf42e",
+      "evidence_path": "/data/swi-algo/Swi-IP-Config/swie-app-mac/data/tracer-daily-acecut/source-cache/93aa875f0f14316d6064afdcdf44f12bd7e8dc412c3d0363afbc2c8a770a63f6.json",
+      "evidence_sha256": "08ca73c402be73fd9fdd3d986539ad4d90ae9fb387b1e9b39b55330c00c8f7c3"
+    }
+  ]
+}
