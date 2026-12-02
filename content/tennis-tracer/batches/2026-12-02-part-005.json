@@ -1,0 +1,25 @@
+{
+  "day": "2026-12-02",
+  "target": 1,
+  "daily_target": 2000,
+  "sequence": 5,
+  "source_kind": "semrush_keywords",
+  "base_commit": "427a5a2277c02e1bf7e30ce64776b119c7165c40",
+  "pages": [
+    {
+      "keyword": "charles bertimon",
+      "normalized": "charles bertimon",
+      "url": "https://acecut.goswie.com/tennis-tracer/charles-bertimon",
+      "evidence_url": "https://www.tennisabstract.com/cgi-bin/player-classic.cgi?p=202293/Charles-Bertimon&f=ACareerqq&q=AliYazdani",
+      "demand_url": "https://www.tennisabstract.com/cgi-bin/player-classic.cgi?p=202293/Charles-Bertimon&f=ACareerqq&q=AliYazdani",
+      "volume": 210.0,
+      "kd": 22.0,
+      "metric_timestamp": "2026-09-16",
+      "source_sha256": "68b895d588dd5e6503e89b76b177a9460f729cae1d56d1000ba993e68f91557e",
+      "source_path": "/data/swi-algo/Swi-App-Factory/Acecut/production/keyword-expansion/runs/20261124T074245Z/exports/tennisabstract.com-organic.Positions-us-20261123-2026-11-24T07_42_44Z-kd22-30.csv",
+      "sha256": "8f24198d1382b1f703d6a2bd8709804df50ae557ef6a9861bbed39b0da306a93",
+      "evidence_path": "/data/swi-algo/Swi-IP-Config/swie-app-mac/data/tracer-daily-acecut/source-cache/cc1a769219750578e76515c6592521c683e882a0e5d7cbfb716058a8574dd59f.json",
+      "evidence_sha256": "b284bce07e847aa5b3f0bb767f4aa42b87615b44cd6b56725276749cbf587773"
+    }
+  ]
+}
