@@ -1,0 +1,25 @@
+{
+  "day": "2026-12-02",
+  "target": 1,
+  "daily_target": 2000,
+  "sequence": 6,
+  "source_kind": "semrush_keywords",
+  "base_commit": "7e5eb01819de090d118f24e4227a88dcdf241ae3",
+  "pages": [
+    {
+      "keyword": "huang tsung-hao",
+      "normalized": "huang tsung-hao",
+      "url": "https://acecut.goswie.com/tennis-tracer/huang-tsung-hao",
+      "evidence_url": "https://www.tennisabstract.com/cgi-bin/player-classic.cgi?p=202356/Tsung-Hao-Huang&f=ACareerqq&q=GarrettJohns",
+      "demand_url": "https://www.tennisabstract.com/cgi-bin/player-classic.cgi?p=202356/Tsung-Hao-Huang&f=ACareerqq&q=GarrettJohns",
+      "volume": 210.0,
+      "kd": 22.0,
+      "metric_timestamp": "2026-10-28",
+      "source_sha256": "68b895d588dd5e6503e89b76b177a9460f729cae1d56d1000ba993e68f91557e",
+      "source_path": "/data/swi-algo/Swi-App-Factory/Acecut/production/keyword-expansion/runs/20261124T074245Z/exports/tennisabstract.com-organic.Positions-us-20261123-2026-11-24T07_42_44Z-kd22-30.csv",
+      "sha256": "0faa54e7a34afbb888a27a6076cdbafa150c6ca3a7444f08a5b5f4c16de1dab0",
+      "evidence_path": "/data/swi-algo/Swi-IP-Config/swie-app-mac/data/tracer-daily-acecut/source-cache/2482d4035c35728b0ad2ce18d07263e849173c79409f87e6af8387a27da5fec0.json",
+      "evidence_sha256": "6de2c9b232cc62958d8ddbf52d5d843512b04902b6a1513ca25c30d63e2b79fa"
+    }
+  ]
+}
