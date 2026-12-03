@@ -1,0 +1,25 @@
+{
+  "day": "2026-12-03",
+  "target": 1,
+  "daily_target": 2000,
+  "sequence": 3,
+  "source_kind": "semrush_keywords",
+  "base_commit": "c796499f686cbdee9f316e469dbeff83ae3450cc",
+  "pages": [
+    {
+      "keyword": "ryota tanuma",
+      "normalized": "ryota tanuma",
+      "url": "https://acecut.goswie.com/tennis-tracer/ryota-tanuma",
+      "evidence_url": "https://www.tennisabstract.com/cgi-bin/player.cgi?p=RyotaTanuma",
+      "demand_url": "https://www.tennisabstract.com/cgi-bin/player.cgi?p=RyotaTanuma",
+      "volume": 210.0,
+      "kd": 14.0,
+      "metric_timestamp": "2026-10-15",
+      "source_sha256": "2192dde26bee71c926768dc784240e2eb10ceae8b1ae8bba2f7497417e6390e4",
+      "source_path": "/data/swi-algo/Swi-App-Factory/Acecut/production/keyword-expansion/runs/20261124T074245Z/exports/tennisabstract.com-organic.Positions-us-20261123-2026-11-24T07_42_44Z-kd0-15.csv",
+      "sha256": "d96d70c3fb6444f597aee84fc340504ab2814280074ed92f4851a9e856df864d",
+      "evidence_path": "/data/swi-algo/Swi-IP-Config/swie-app-mac/data/tracer-daily-acecut/source-cache/14f442910b78026f39e241e63ef0f1ffd3348ba3c18376963b1f322a8369374e.json",
+      "evidence_sha256": "5544318424a81eac0052b80f02e71bbcd3bedff391cb14bfeb85b38502de94cb"
+    }
+  ]
+}
