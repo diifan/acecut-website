@@ -1,0 +1,25 @@
+{
+  "day": "2026-12-03",
+  "target": 1,
+  "daily_target": 2000,
+  "sequence": 6,
+  "source_kind": "semrush_keywords",
+  "base_commit": "df03e40ad547aa14cac440ff6a3c34ca0c9b64a7",
+  "pages": [
+    {
+      "keyword": "natalia zvereva",
+      "normalized": "natalia zvereva",
+      "url": "https://acecut.goswie.com/tennis-tracer/natalia-zvereva",
+      "evidence_url": "https://www.tennisabstract.com/cgi-bin/wplayer.cgi?p=NataliaZvereva",
+      "demand_url": "https://www.tennisabstract.com/cgi-bin/wplayer.cgi?p=NataliaZvereva",
+      "volume": 140.0,
+      "kd": 25.0,
+      "metric_timestamp": "2026-10-07",
+      "source_sha256": "68b895d588dd5e6503e89b76b177a9460f729cae1d56d1000ba993e68f91557e",
+      "source_path": "/data/swi-algo/Swi-App-Factory/Acecut/production/keyword-expansion/runs/20261124T074245Z/exports/tennisabstract.com-organic.Positions-us-20261123-2026-11-24T07_42_44Z-kd22-30.csv",
+      "sha256": "6d6a13b34b5f729cc94d2f78a820d8b19fff6f986abbcb28e8884c743e40c620",
+      "evidence_path": "/data/swi-algo/Swi-IP-Config/swie-app-mac/data/tracer-daily-acecut/source-cache/4434d5edf3290a9a949036dfe166b4373c8bea3e3a349fb1225a38e0e08aeef5.json",
+      "evidence_sha256": "c08c485102d12326bff75169aa3cf80fcd215a5eae987c53ac15a4b27a9b8e08"
+    }
+  ]
+}
