@@ -1,0 +1,25 @@
+{
+  "day": "2026-12-03",
+  "target": 1,
+  "daily_target": 2000,
+  "sequence": 4,
+  "source_kind": "semrush_keywords",
+  "base_commit": "be773cc3ddf54694d2dd1083ef35b4e97d3e40ee",
+  "pages": [
+    {
+      "keyword": "ye cong mo",
+      "normalized": "ye cong mo",
+      "url": "https://acecut.goswie.com/tennis-tracer/ye-cong-mo",
+      "evidence_url": "https://www.tennisabstract.com/cgi-bin/player.cgi?p=YeCongMo",
+      "demand_url": "https://www.tennisabstract.com/cgi-bin/player.cgi?p=YeCongMo",
+      "volume": 210.0,
+      "kd": 19.0,
+      "metric_timestamp": "2026-10-09",
+      "source_sha256": "e42c5b41e55552fadae5c1e586cbc85db27b6f862f600f170d99255dbbc66f44",
+      "source_path": "/data/swi-algo/Swi-App-Factory/Acecut/production/keyword-expansion/runs/20261124T074245Z/exports/tennisabstract.com-organic.Positions-us-20261123-2026-11-24T07_42_44Z-kd15-22.csv",
+      "sha256": "d470a51e8eebcffc4ecd26efaab265f2bbf6510d8cf192932b53653d8a105545",
+      "evidence_path": "/data/swi-algo/Swi-IP-Config/swie-app-mac/data/tracer-daily-acecut/source-cache/524bf3ed21eff327efccfd4fb4c8a3b2391d4de44b670a50da8470ffcf78220a.json",
+      "evidence_sha256": "c119b92004685c6f850347213a25311c2aa770b87f6b68de775ae59ee1500417"
+    }
+  ]
+}
