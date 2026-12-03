@@ -1,0 +1,25 @@
+{
+  "day": "2026-12-03",
+  "target": 1,
+  "daily_target": 2000,
+  "sequence": 2,
+  "source_kind": "semrush_keywords",
+  "base_commit": "35825e02c5704b7b1c474f1ae960e7d94324c8c1",
+  "pages": [
+    {
+      "keyword": "pietro fellin",
+      "normalized": "pietro fellin",
+      "url": "https://acecut.goswie.com/tennis-tracer/pietro-fellin",
+      "evidence_url": "https://www.tennisabstract.com/cgi-bin/player.cgi?p=PietroFellin",
+      "demand_url": "https://www.tennisabstract.com/cgi-bin/player.cgi?p=PietroFellin",
+      "volume": 210.0,
+      "kd": 18.0,
+      "metric_timestamp": "2026-09-16",
+      "source_sha256": "e42c5b41e55552fadae5c1e586cbc85db27b6f862f600f170d99255dbbc66f44",
+      "source_path": "/data/swi-algo/Swi-App-Factory/Acecut/production/keyword-expansion/runs/20261124T074245Z/exports/tennisabstract.com-organic.Positions-us-20261123-2026-11-24T07_42_44Z-kd15-22.csv",
+      "sha256": "48a1751e3ea1939d51fa6fd28832fb3bc20f3c994748b20e7f59cf9ccbb58806",
+      "evidence_path": "/data/swi-algo/Swi-IP-Config/swie-app-mac/data/tracer-daily-acecut/source-cache/1ab086fc055d8cfd2b139d5f04cb71f5338e35cb6674b0630527bf8539413a05.json",
+      "evidence_sha256": "a06dfd740ed9284f998ddeafaf8ac0318ac316f2fe9fd78525a7fb2e8e6ab1cc"
+    }
+  ]
+}
