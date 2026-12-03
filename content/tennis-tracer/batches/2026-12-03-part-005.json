@@ -1,0 +1,25 @@
+{
+  "day": "2026-12-03",
+  "target": 1,
+  "daily_target": 2000,
+  "sequence": 5,
+  "source_kind": "semrush_keywords",
+  "base_commit": "1060e5dc2ce2e4673fc2898bc8f92deaed27e2ae",
+  "pages": [
+    {
+      "keyword": "georgia pedone",
+      "normalized": "georgia pedone",
+      "url": "https://acecut.goswie.com/tennis-tracer/georgia-pedone",
+      "evidence_url": "https://www.tennisabstract.com/cgi-bin/wplayer.cgi?p=GeorgiaPedone",
+      "demand_url": "https://www.tennisabstract.com/cgi-bin/wplayer.cgi?p=GeorgiaPedone",
+      "volume": 210.0,
+      "kd": 22.0,
+      "metric_timestamp": "2026-11-21",
+      "source_sha256": "68b895d588dd5e6503e89b76b177a9460f729cae1d56d1000ba993e68f91557e",
+      "source_path": "/data/swi-algo/Swi-App-Factory/Acecut/production/keyword-expansion/runs/20261124T074245Z/exports/tennisabstract.com-organic.Positions-us-20261123-2026-11-24T07_42_44Z-kd22-30.csv",
+      "sha256": "2d0f5ffd130d0b34532fe3443bbba1792b43bd8017967fca1b90cb14af27d98a",
+      "evidence_path": "/data/swi-algo/Swi-IP-Config/swie-app-mac/data/tracer-daily-acecut/source-cache/c5c572c42de3009c2def201eaf66c0ce43489a6b959bcdf42c1161fee88f9802.json",
+      "evidence_sha256": "4893da0c26767303716b0e260290bc1c15573ebbc21172a633c6a2eb6e991ba2"
+    }
+  ]
+}
