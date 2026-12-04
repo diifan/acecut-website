@@ -1,6 +1,6 @@
 {
   "day": "2026-12-04",
-  "target": 5,
+  "target": 6,
   "daily_target": 2000,
   "sequence": 3,
   "source_kind": "semrush_keywords",
@@ -80,6 +80,21 @@
       "sha256": "a0865559e183938849baec8660616c3a0cf7a26601ded9aa8453b5f7c02b20e6",
       "evidence_path": "/data/swi-algo/Swi-IP-Config/swie-app-mac/data/tracer-daily-acecut/source-cache/715a5bad3471fb46d5c682fe0c323b4d051c1f23d05b067a27510b298acfb131.json",
       "evidence_sha256": "3afc5bb72aeac2d8d987533266bda268d7195f853837ea4cc931b8490936acb4"
+    },
+    {
+      "keyword": "grigoriy lomakin",
+      "normalized": "grigoriy lomakin",
+      "url": "https://acecut.goswie.com/tennis-tracer/grigoriy-lomakin",
+      "evidence_url": "https://www.tennisabstract.com/cgi-bin/player-classic.cgi?p=200441/Grigoriy-Lomakin&f=A2026qq",
+      "demand_url": "https://www.tennisabstract.com/cgi-bin/player-classic.cgi?p=200441/Grigoriy-Lomakin&f=A2026qq",
+      "volume": 140.0,
+      "kd": 14.0,
+      "metric_timestamp": "2026-10-09",
+      "source_sha256": "2192dde26bee71c926768dc784240e2eb10ceae8b1ae8bba2f7497417e6390e4",
+      "source_path": "/data/swi-algo/Swi-App-Factory/Acecut/production/keyword-expansion/runs/20261124T074245Z/exports/tennisabstract.com-organic.Positions-us-20261123-2026-11-24T07_42_44Z-kd0-15.csv",
+      "sha256": "015acc7e3e72aecbda0c4a6c2f3d3770d72a5c42dc802406e2dec97acad9cc13",
+      "evidence_path": "/data/swi-algo/Swi-IP-Config/swie-app-mac/data/tracer-daily-acecut/source-cache/8588b20abe2ecaed139b31c1bea572b042a7d2eb68f14f48f65af43655934375.json",
+      "evidence_sha256": "9971fb1fc9205a763da4cdf68c5127f94644870c79fc4e49976b1e505833deca"
     }
   ]
 }
