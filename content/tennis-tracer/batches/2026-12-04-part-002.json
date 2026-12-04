@@ -1,0 +1,55 @@
+{
+  "day": "2026-12-04",
+  "target": 3,
+  "daily_target": 2000,
+  "sequence": 2,
+  "source_kind": "semrush_keywords",
+  "base_commit": "ef3dc9d703de40680daef4401782431c263ae8b0",
+  "pages": [
+    {
+      "keyword": "adrian oetzbach",
+      "normalized": "adrian oetzbach",
+      "url": "https://acecut.goswie.com/tennis-tracer/adrian-oetzbach",
+      "evidence_url": "https://www.tennisabstract.com/cgi-bin/player-classic.cgi?p=144907/Adrian-Oetzbach&f=ACareerqq&q=ReeceFalck",
+      "demand_url": "https://www.tennisabstract.com/cgi-bin/player-classic.cgi?p=144907/Adrian-Oetzbach&f=ACareerqq&q=ReeceFalck",
+      "volume": 140.0,
+      "kd": 15.0,
+      "metric_timestamp": "2026-10-15",
+      "source_sha256": "e42c5b41e55552fadae5c1e586cbc85db27b6f862f600f170d99255dbbc66f44",
+      "source_path": "/data/swi-algo/Swi-App-Factory/Acecut/production/keyword-expansion/runs/20261124T074245Z/exports/tennisabstract.com-organic.Positions-us-20261123-2026-11-24T07_42_44Z-kd15-22.csv",
+      "sha256": "1859f3283ab187d71b2db94cf813a86f748eb0cfbc509de770c2e6da785b3154",
+      "evidence_path": "/data/swi-algo/Swi-IP-Config/swie-app-mac/data/tracer-daily-acecut/source-cache/dd967ef99c3d4e6d7767bae1cbde06819ec7b422a868fb3bef1ebe8ef6c6018e.json",
+      "evidence_sha256": "a2caaa2389a3244660a2b7ef43527639466dff3cd699e70500775f28ea28bbe8"
+    },
+    {
+      "keyword": "yuta kawahashi",
+      "normalized": "yuta kawahashi",
+      "url": "https://acecut.goswie.com/tennis-tracer/yuta-kawahashi",
+      "evidence_url": "https://www.tennisabstract.com/cgi-bin/player-classic.cgi?p=200665/Yuta-Kawahashi&f=ACareerqq&q=PengyuLu",
+      "demand_url": "https://www.tennisabstract.com/cgi-bin/player-classic.cgi?p=200665/Yuta-Kawahashi&f=ACareerqq&q=PengyuLu",
+      "volume": 140.0,
+      "kd": 15.0,
+      "metric_timestamp": "2026-10-10",
+      "source_sha256": "e42c5b41e55552fadae5c1e586cbc85db27b6f862f600f170d99255dbbc66f44",
+      "source_path": "/data/swi-algo/Swi-App-Factory/Acecut/production/keyword-expansion/runs/20261124T074245Z/exports/tennisabstract.com-organic.Positions-us-20261123-2026-11-24T07_42_44Z-kd15-22.csv",
+      "sha256": "ab7cd79ddb22cecf3873a5a9233ff3b2a040d03d1c801e293f8ca6799e97cdb0",
+      "evidence_path": "/data/swi-algo/Swi-IP-Config/swie-app-mac/data/tracer-daily-acecut/source-cache/1b6639e90a0420cf02536c8d12d62ad0e408d10d91775bb0ed275c06f9f2e345.json",
+      "evidence_sha256": "841b6c2d11b5f83db88062270a49503af38289f57bcc807d954ef429e7f80532"
+    },
+    {
+      "keyword": "menelaos efstathiou",
+      "normalized": "menelaos efstathiou",
+      "url": "https://acecut.goswie.com/tennis-tracer/menelaos-efstathiou",
+      "evidence_url": "https://www.tennisabstract.com/cgi-bin/player-classic.cgi?p=144949/Menelaos-Efstathiou&f=A2024qq",
+      "demand_url": "https://www.tennisabstract.com/cgi-bin/player-classic.cgi?p=144949/Menelaos-Efstathiou&f=A2024qq",
+      "volume": 140.0,
+      "kd": 20.0,
+      "metric_timestamp": "2026-10-01",
+      "source_sha256": "e42c5b41e55552fadae5c1e586cbc85db27b6f862f600f170d99255dbbc66f44",
+      "source_path": "/data/swi-algo/Swi-App-Factory/Acecut/production/keyword-expansion/runs/20261124T074245Z/exports/tennisabstract.com-organic.Positions-us-20261123-2026-11-24T07_42_44Z-kd15-22.csv",
+      "sha256": "1ff40c72cd1b7e342553bd7efacee222a85e03a9a030f64988a9353e66ba6c4f",
+      "evidence_path": "/data/swi-algo/Swi-IP-Config/swie-app-mac/data/tracer-daily-acecut/source-cache/c2e7899d698e48d4091b2a9aab82e6f11708f8f6a17b5ce47e7894ca60b4e35a.json",
+      "evidence_sha256": "72791566b989bb59bba108c3acfdbd61ded2cc7bda49ee4b4bc16adf5f6da7e2"
+    }
+  ]
+}
