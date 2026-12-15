@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AceCut 圣诞限定 Tracer 特效展示 · 12 款网球圣诞特效预览</title>
+<meta name="description" content="AceCut 圣诞限定 12 款网球 Ball Tracer 与落点庆祝特效：圣诞老人驯鹿雪橇、黄金双铃、发光圣诞树、拐杖糖、暴风雪、极光、姜饼人、圣诞烟花与 AceCut 霓虹闪电。" />
+<link rel="canonical" href="https://acecut.goswie.com/christmas-tracers" />
+<meta property="og:title" content="AceCut 圣诞限定 Tracer 特效展示 · 12 款网球圣诞特效" />
+<meta property="og:description" content="12 款圣诞限定网球 Ball Tracer 与落点特效预览（含 4 款定制圣诞音效），支持慢放与分类筛选。" />
+<meta property="og:url" content="https://acecut.goswie.com/christmas-tracers" />
+<meta property="og:type" content="website" />
+<style>
+  :root {
+    --bg: #08110c;
+    --surface: rgba(255, 255, 255, 0.045);
+    --border: rgba(255, 255, 255, 0.10);
+    --lime: #d2fc39;
+    --red: #ff3049;
+    --gold: #ffd447;
+    --text: #f5f7f4;
+    --muted: #a6b4aa;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0;
+    background:
+      radial-gradient(circle at 85% 0%, rgba(255, 48, 73, 0.22) 0%, transparent 42%),
+      radial-gradient(circle at 12% 8%, rgba(210, 252, 57, 0.16) 0%, transparent 38%),
+      radial-gradient(circle at 50% 100%, rgba(16, 86, 48, 0.26) 0%, transparent 55%),
+      var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+  .snow-layer {
+    position: fixed; inset: 0; pointer-events: none; z-index: 0; overflow: hidden;
+  }
+  .flake {
+    position: absolute; top: -12px; border-radius: 50%; background: #fff; opacity: 0.55;
+    animation: fall linear infinite;
+  }
+  @keyframes fall {
+    to { transform: translateY(105vh) translateX(28px); }
+  }
+  .wrap {
+    position: relative; z-index: 1; max-width: 1420px; margin: 0 auto; padding: 24px 24px 64px;
+  }
+  .topbar {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+    margin-bottom: 22px;
+  }
+  .brand {
+    display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text);
+    font-weight: 800; font-size: 18px; letter-spacing: -0.02em;
+  }
+  .brand-pill {
+    background: var(--lime); color: #0b160d; font-size: 11px; font-weight: 800;
+    padding: 3px 9px; border-radius: 999px; letter-spacing: 0.04em; text-transform: uppercase;
+  }
+  .nav-links { display: flex; gap: 10px; flex-wrap: wrap; }
+  .nav-links a {
+    color: var(--muted); text-decoration: none; font-size: 13px; font-weight: 600;
+    padding: 7px 14px; border-radius: 999px; border: 1px solid var(--border);
+    background: rgba(255,255,255,0.03); transition: 0.18s;
+  }
+  .nav-links a:hover { color: #fff; border-color: rgba(210, 252, 57, 0.55); }
+  .nav-links a.cta {
+    background: var(--lime); color: #0c170d; border-color: var(--lime);
+  }
+  header {
+    display: flex; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; gap: 18px;
+    padding: 24px 26px; border-radius: 22px;
+    background: linear-gradient(135deg, rgba(255, 48, 73, 0.14), rgba(14, 34, 22, 0.85) 55%, rgba(210, 252, 57, 0.10));
+    border: 1px solid rgba(255, 255, 255, 0.11);
+    box-shadow: 0 22px 50px rgba(0, 0, 0, 0.45);
+    margin-bottom: 22px;
+  }
+  h1 {
+    margin: 0; font-size: clamp(24px, 3vw, 34px); font-weight: 800; letter-spacing: -0.025em;
+  }
+  .sub {
+    margin: 8px 0 0; color: var(--muted); font-size: 14px; line-height: 1.55; max-width: 720px;
+  }
+  .toolbar {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+    margin-bottom: 22px;
+  }
+  .controls, .filters { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  button {
+    background: rgba(255, 255, 255, 0.08); color: #fff; border: 1px solid rgba(255, 255, 255, 0.15);
+    padding: 8px 14px; border-radius: 999px; font-size: 13px; font-weight: 600; cursor: pointer;
+    transition: 0.16s ease;
+  }
+  button:hover { background: rgba(210, 252, 57, 0.18); border-color: rgba(210, 252, 57, 0.6); }
+  button.active { background: var(--lime); color: #0c170d; border-color: var(--lime); }
+  button.audio-btn.on { background: var(--red); color: #fff; border-color: var(--red); }
+  .grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); gap: 20px;
+  }
+  @media (max-width: 480px) {
+    .wrap { padding: 16px 14px 48px; }
+    .grid { grid-template-columns: 1fr; }
+    header { padding: 18px; }
+  }
+  .card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 18px; overflow: hidden;
+    box-shadow: 0 18px 42px rgba(0, 0, 0, 0.42);
+    transition: transform 0.2s ease, border-color 0.2s ease;
+  }
+  .card:hover { transform: translateY(-3px); border-color: rgba(210, 252, 57, 0.45); }
+  .card.hidden { display: none; }
+  .video-wrap { position: relative; background: #000; aspect-ratio: 16 / 9; }
+  video { width: 100%; height: 100%; display: block; object-fit: cover; }
+  .badge-row {
+    position: absolute; top: 10px; left: 10px; display: flex; gap: 6px; pointer-events: none;
+  }
+  .badge {
+    font-size: 11px; font-weight: 700; padding: 4px 9px; border-radius: 999px;
+    backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+    background: rgba(10, 18, 13, 0.76); border: 1px solid rgba(255,255,255,0.16); color: #fff;
+  }
+  .badge.hot { background: rgba(255, 48, 73, 0.88); border-color: rgba(255, 130, 145, 0.6); }
+  .badge.ace { background: rgba(210, 252, 57, 0.92); color: #0a140b; border-color: var(--lime); }
+  .meta { padding: 15px 18px 17px; }
+  .meta h3 { margin: 0 0 6px; font-size: 16.5px; font-weight: 700; line-height: 1.3; }
+  .meta p { margin: 0; font-size: 13px; color: var(--muted); line-height: 1.55; }
+  footer {
+    margin-top: 38px; text-align: center; color: var(--muted); font-size: 13px;
+  }
+</style>
+</head>
+<body>
+<div class="snow-layer" id="snowLayer" aria-hidden="true"></div>
+<div class="wrap">
+  <div class="topbar">
+    <a class="brand" href="/">
+      <span>🎾 AceCut</span>
+      <span class="brand-pill">Christmas Lab</span>
+    </a>
+    <div class="nav-links">
+      <a href="/">返回官网首页</a>
+      <a href="/try-tracer" class="cta">免费在线体验 Tracer →</a>
+    </div>
+  </div>
+
+  <header>
+    <div>
+      <h1>🎄 AceCut 圣诞限定 Ball Tracer 特效（12 款动态预览）</h1>
+      <p class="sub">基于真实网球多拍对拉原片与实测球轨渲染 · 每拍飞行轨迹 + 落点弹跳圣诞大爆炸，支持纯矢量确定性绘制与圣诞音效，专为 Reels / TikTok 圣诞爆款传播打造。</p>
+    </div>
+  </header>
+
+  <div class="toolbar">
+    <div class="filters">
+      <button class="active" onclick="filterCards('all', this)">全部 12 款</button>
+      <button onclick="filterCards('audio', this)">🔊 带圣诞音效 (4)</button>
+      <button onclick="filterCards('funny', this)">🎅 抽象吸睛 (4)</button>
+      <button onclick="filterCards('glow', this)">✨ 炫酷光效 (4)</button>
+    </div>
+    <div class="controls">
+      <button id="btnAudio" class="audio-btn" onclick="toggleAudio()">🔊 开启圣诞音效</button>
+      <button id="btn1x" class="active" onclick="setRate(1.0)">1.0x 原速</button>
+      <button id="btn05x" onclick="setRate(0.5)">0.5x 慢放</button>
+      <button id="btn025x" onclick="setRate(0.25)">0.25x 超慢</button>
+      <button onclick="syncAll()">↻ 全部同步重播</button>
+    </div>
+  </div>
+
+  <div class="grid" id="grid">
+    <article class="card" data-tags="audio funny">
+      <div class="video-wrap">
+        <video data-audio="1" src="/assets/christmas-tracers/santa_sleigh_ride.mp4" autoplay loop muted playsinline controls></video>
+        <div class="badge-row"><span class="badge hot">🔥 爆款首选</span><span class="badge">🔊 雪橇铃声</span></div>
+      </div>
+      <div class="meta">
+        <h3>1. Santa Sleigh Ride · 抽象圣诞老人驯鹿雪橇</h3>
+        <p>网球化身圣诞老人驾红色雪橇 + 发光红鼻子鲁道夫沿真实球轨狂飙过网，落地瞬间炸出漫天五彩礼盒 + 霓虹「HO HO HO!」弹幕。</p>
+      </div>
+    </article>
+
+    <article class="card" data-tags="audio glow">
+      <div class="video-wrap">
+        <video data-audio="1" src="/assets/christmas-tracers/jingle_bells.mp4" autoplay loop muted playsinline controls></video>
+        <div class="badge-row"><span class="badge hot">🔥 强传播</span><span class="badge">🔊 叮铃铃音效</span></div>
+      </div>
+      <div class="meta">
+        <h3>2. Jingle Bells · 黄金双铃交响</h3>
+        <p>红金丝带光轨 + 沿途摇摆小金铃与漂浮音符；每次落点弹出系着大红蝴蝶结的金色双铃剧烈摇晃 + 金色声波涟漪 + 清脆铃铛旋律。</p>
+      </div>
+    </article>
+
+    <article class="card" data-tags="glow">
+      <div class="video-wrap">
+        <video src="/assets/christmas-tracers/christmas_tree.mp4" autoplay loop muted playsinline controls></video>
+        <div class="badge-row"><span class="badge">🎄 圣诞树</span></div>
+      </div>
+      <div class="meta">
+        <h3>3. Lit Christmas Tree · 霓虹发光圣诞树</h3>
+        <p>松绿金丝带尾迹 + 彩色闪烁灯珠；每次网球落地瞬间在球场表面弹性长出一棵三层发光圣诞树、闪烁彩球与旋转树顶大金星。</p>
+      </div>
+    </article>
+
+    <article class="card" data-tags="funny">
+      <div class="video-wrap">
+        <video src="/assets/christmas-tracers/candy_cane.mp4" autoplay loop muted playsinline controls></video>
+        <div class="badge-row"><span class="badge">🍬 拐杖糖</span></div>
+      </div>
+      <div class="meta">
+        <h3>4. Candy Cane Swirl · 旋转拐杖糖</h3>
+        <p>高对比红白螺旋斜条纹糖果丝带 + 旋转薄荷糖球头；落点炸开红白薄荷糖旋转漩涡与飞溅糖果圆片，球场上辨识度拉满。</p>
+      </div>
+    </article>
+
+    <article class="card" data-tags="audio glow">
+      <div class="video-wrap">
+        <video data-audio="1" src="/assets/christmas-tracers/frost_swish.mp4" autoplay loop muted playsinline controls></video>
+        <div class="badge-row"><span class="badge">❄️ 冰封球场</span><span class="badge">🔊 冰晶音效</span></div>
+      </div>
+      <div class="meta">
+        <h3>5. Blizzard Freeze · 暴风雪冰封球场</h3>
+        <p>极寒冰蓝白双层冷光彗星 + 旋转六角大雪花尾迹；落地瞬间在地面炸开六角冰晶冲击环与漫天暴雪，搭配清脆冰晶音阶。</p>
+      </div>
+    </article>
+
+    <article class="card" data-tags="funny">
+      <div class="video-wrap">
+        <video src="/assets/christmas-tracers/santa_hat.mp4" autoplay loop muted playsinline controls></video>
+        <div class="badge-row"><span class="badge">🎅 扣圣诞帽</span></div>
+      </div>
+      <div class="meta">
+        <h3>6. Santa Hat Bounce · 落点扣圣诞帽</h3>
+        <p>红白绒毛双层尾迹 + 球头戴迷你圣诞帽；落地瞬间从天而降「啪」地扣上一顶超大弹性圣诞帽，带压扁回弹与甩动白毛球。</p>
+      </div>
+    </article>
+
+    <article class="card" data-tags="glow">
+      <div class="video-wrap">
+        <video src="/assets/christmas-tracers/northern_lights.mp4" autoplay loop muted playsinline controls></video>
+        <div class="badge-row"><span class="badge">🌌 氛围大片</span></div>
+      </div>
+      <div class="meta">
+        <h3>7. Northern Lights · 极光圣诞夜</h3>
+        <p>流动波浪形多带北极光幕布（翡翠绿 → 冰青 → 极光紫 → 暖金）掠过网球场；落点绽放三层极光波纹与十字星芒。</p>
+      </div>
+    </article>
+
+    <article class="card" data-tags="funny">
+      <div class="video-wrap">
+        <video src="/assets/christmas-tracers/gingerbread_man.mp4" autoplay loop muted playsinline controls></video>
+        <div class="badge-row"><span class="badge hot">🍪 超级魔性</span></div>
+      </div>
+      <div class="meta">
+        <h3>8. Gingerbread Man · 暴走姜饼人</h3>
+        <p>网球直接变成翻滚大笑的卡通姜饼人，一路狂撒红绿黄白糖豆；落点炸开彩色糖霜星雨 + 姜饼人弹跳庆祝，评论区互动率爆表。</p>
+      </div>
+    </article>
+
+    <article class="card" data-tags="audio glow">
+      <div class="video-wrap">
+        <video data-audio="1" src="/assets/christmas-tracers/xmas_fireworks.mp4" autoplay loop muted playsinline controls></video>
+        <div class="badge-row"><span class="badge">🎆 烟花秀</span><span class="badge">🔊 烟花音效</span></div>
+      </div>
+      <div class="meta">
+        <h3>9. Christmas Fireworks · 圣诞夜烟花秀</h3>
+        <p>金红流星火星尾迹；每次落点与回球炸开红、绿、金三色大号圣诞礼花弹与垂落金柳火花雨，配真实烟花爆裂音效。</p>
+      </div>
+    </article>
+
+    <article class="card" data-tags="glow">
+      <div class="video-wrap">
+        <video src="/assets/christmas-tracers/holiday_lights.mp4" autoplay loop muted playsinline controls></video>
+        <div class="badge-row"><span class="badge">💡 彩灯串</span></div>
+      </div>
+      <div class="meta">
+        <h3>10. Fairy String Lights · 圣诞彩灯串</h3>
+        <p>深绿电线沿真实球轨串起红/金/绿/蓝/粉五色呼吸大灯泡（自带径向柔光晕），落点触发彩色圣诞光斑散景（Bokeh）爆闪。</p>
+      </div>
+    </article>
+
+    <article class="card" data-tags="funny">
+      <div class="video-wrap">
+        <video src="/assets/christmas-tracers/mystery_gift_shower.mp4" autoplay loop muted playsinline controls></video>
+        <div class="badge-row"><span class="badge">🎁 礼盒雨</span></div>
+      </div>
+      <div class="meta">
+        <h3>11. Mystery Gift Shower · 圣诞盲盒礼盒雨</h3>
+        <p>红金绸带轨迹一路旋转飞出彩色迷你礼盒；落点弹出大号圣诞礼盒剧烈抖动并向空中喷射金星礼花。</p>
+      </div>
+    </article>
+
+    <article class="card" data-tags="glow">
+      <div class="video-wrap">
+        <video src="/assets/christmas-tracers/grinch_neon_ace.mp4" autoplay loop muted playsinline controls></video>
+        <div class="badge-row"><span class="badge ace">⚡ AceCut 专属联名</span></div>
+      </div>
+      <div class="meta">
+        <h3>12. Grinch Neon Lightning · AceCut 圣诞荧光绿闪电</h3>
+        <p>融合 AceCut 标志性荧光绿与圣诞猩红双色高压锯齿闪电，落点炸出红绿双色电弧冲击波 + 霓虹「MERRY ACE!」闪字。</p>
+      </div>
+    </article>
+  </div>
+
+  <footer>
+    AceCut Christmas Tracer Lab · 基于真实网球多拍录像与实测轨迹渲染 · 100% 确定性矢量绘制，可直接移植至 iOS CoreGraphics / CoreAnimation 预览与导出。
+  </footer>
+</div>
+
+<script>
+  const videos = () => Array.from(document.querySelectorAll('video'));
+  let audioOn = false;
+
+  function setRate(r) {
+    videos().forEach(v => { v.playbackRate = r; });
+    ['btn1x', 'btn05x', 'btn025x'].forEach(id => document.getElementById(id).classList.remove('active'));
+    if (r === 1) document.getElementById('btn1x').classList.add('active');
+    else if (r === 0.5) document.getElementById('btn05x').classList.add('active');
+    else document.getElementById('btn025x').classList.add('active');
+  }
+
+  function syncAll() {
+    videos().forEach(v => { v.currentTime = 0; v.play().catch(() => {}); });
+  }
+
+  function toggleAudio() {
+    audioOn = !audioOn;
+    const btn = document.getElementById('btnAudio');
+    btn.classList.toggle('on', audioOn);
+    btn.textContent = audioOn ? '🔇 关闭圣诞音效' : '🔊 开启圣诞音效';
+    videos().forEach(v => {
+      if (v.dataset.audio === '1') {
+        v.muted = !audioOn;
+        if (audioOn) { v.currentTime = 0; v.play().catch(() => {}); }
+      }
+    });
+  }
+
+  function filterCards(tag, el) {
+    document.querySelectorAll('.filters button').forEach(b => b.classList.remove('active'));
+    el.classList.add('active');
+    document.querySelectorAll('.card').forEach(card => {
+      const tags = (card.dataset.tags || '').split(' ');
+      card.classList.toggle('hidden', tag !== 'all' && !tags.includes(tag));
+    });
+  }
+
+  // Ambient falling snow
+  const snow = document.getElementById('snowLayer');
+  for (let i = 0; i < 36; i++) {
+    const f = document.createElement('div');
+    f.className = 'flake';
+    const size = 2 + Math.random() * 4;
+    f.style.width = size + 'px';
+    f.style.height = size + 'px';
+    f.style.left = (Math.random() * 100) + 'vw';
+    f.style.animationDuration = (7 + Math.random() * 10) + 's';
+    f.style.animationDelay = (-Math.random() * 14) + 's';
+    snow.appendChild(f);
+  }
+</script>
+</body>
+</html>
