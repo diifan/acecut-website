@@ -119,10 +119,10 @@
 
     <article class="card">
       <div class="card-head">
-        <span>2. 戴圣诞帽（修复后 · 贴合头顶）</span>
-        <span class="tag ok">🎅 防抖 + 真实头宽比例</span>
+        <span>2. 戴圣诞帽（YOLO11n-pose 神经网络关键点锁定）</span>
+        <span class="tag ok">🎅 抬肘挥拍零飘移</span>
       </div>
-      <video id="v1" src="/assets/santa-hat-qa/santa_hat_only.mp4" autoplay loop muted playsinline></video>
+      <video id="v1" src="/assets/santa-hat-qa/santa_hat_only.mp4?v=2" autoplay loop muted playsinline></video>
     </article>
 
     <article class="card">
@@ -130,15 +130,14 @@
         <span>3. 戴圣诞帽 + 场景飘雪</span>
         <span class="tag ok">🎅 + ❄️ 叠加效果</span>
       </div>
-      <video id="v2" src="/assets/santa-hat-qa/santa_hat_snow.mp4" autoplay loop muted playsinline></video>
+      <video id="v2" src="/assets/santa-hat-qa/santa_hat_snow.mp4?v=2" autoplay loop muted playsinline></video>
     </article>
   </div>
 
   <div class="notes">
-    <strong>本次修复要点：</strong>
-    ① 修复帽宽二次放大导致帽子盖住整颗头的 Bug（帽檐总宽精准收敛至真实头宽的 <strong>1.14×</strong>，稳贴头顶帽冠，不再遮脸或盖肩）；
-    ② 逐行扫描头肩边界，自动跳过挥拍经过头顶的细球拍像素，并在白帽与白网融合时用肩顶高度自动推算头顶；
-    ③ 全片中位数头宽锁定 + 9 帧中值去噪 + 双向高斯零延迟平滑，消除闪烁与抖动。线上 <code>/try-tracer</code> 与 iOS 端已同步采用该比例规范。
+    <strong>本次 v2 根治飘移升级：</strong>
+    ① 彻底弃用背景差分轮廓法（抬肘/举拍会被误当成头），改用 <strong>YOLO11n-pose 神经网络 17 点人体姿态模型</strong> 直接识别双耳/头眼/双肩关键点，抬肘挥拍与球拍遮挡时严格锁死头顶、绝不飘到胳膊上；
+    ② 线性插值补漏 + 全片头宽中位数锁尺寸 + 双向高斯零延迟平滑；线上 <code>/try-tracer</code> 后端已同步切到 YOLO11n-pose。
   </div>
 </div>
 
