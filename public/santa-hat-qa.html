@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex, nofollow" />
+<title>AceCut 圣诞帽贴合度与防抖对比监控 · Santa Hat QA</title>
+<style>
+  :root {
+    --bg: #08110c;
+    --surface: rgba(255,255,255,0.05);
+    --border: rgba(255,255,255,0.12);
+    --lime: #d2fc39;
+    --red: #ff3049;
+    --text: #f5f7f4;
+    --muted: #9fb0a5;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", sans-serif;
+    padding: 20px 18px 48px;
+  }
+  .wrap { max-width: 1280px; margin: 0 auto; }
+  header {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+    gap: 12px; margin-bottom: 18px;
+  }
+  h1 { margin: 0; font-size: clamp(20px, 2.8vw, 28px); }
+  .sub { color: var(--muted); font-size: 13px; margin-top: 4px; }
+  .nav-links { display: flex; gap: 10px; }
+  .nav-links a {
+    color: var(--text); text-decoration: none; font-size: 13px; font-weight: 600;
+    padding: 8px 14px; border-radius: 999px; border: 1px solid var(--border);
+    background: var(--surface);
+  }
+  .controls {
+    display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
+    padding: 12px 14px; border-radius: 14px; background: var(--surface);
+    border: 1px solid var(--border); margin-bottom: 18px;
+  }
+  button {
+    border: 1px solid var(--border); background: rgba(255,255,255,0.08);
+    color: var(--text); padding: 8px 14px; border-radius: 999px;
+    font-size: 13px; font-weight: 700; cursor: pointer;
+  }
+  button.primary { background: var(--lime); color: #07130c; border-color: var(--lime); }
+  button.active { border-color: var(--lime); color: var(--lime); }
+  .scrubber { flex: 1; min-width: 200px; display: flex; align-items: center; gap: 10px; }
+  input[type=range] { flex: 1; accent-color: var(--lime); }
+  .time-label { font-variant-numeric: tabular-nums; font-size: 12px; color: var(--muted); min-width: 84px; text-align: right; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+  }
+  @media (max-width: 860px) {
+    .grid { grid-template-columns: 1fr; }
+  }
+  .card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 16px; overflow: hidden;
+  }
+  .card-head {
+    padding: 10px 14px; display: flex; align-items: center; justify-content: space-between;
+    border-bottom: 1px solid var(--border); font-size: 13px; font-weight: 700;
+  }
+  .tag {
+    font-size: 11px; padding: 3px 8px; border-radius: 999px;
+    background: rgba(255,48,73,0.2); color: #ff8c9a; border: 1px solid rgba(255,48,73,0.45);
+  }
+  .tag.ok { background: rgba(210,252,57,0.18); color: var(--lime); border-color: rgba(210,252,57,0.45); }
+  video { width: 100%; display: block; background: #000; aspect-ratio: 9 / 16; object-fit: contain; }
+  .notes {
+    margin-top: 18px; padding: 14px 16px; border-radius: 14px;
+    background: var(--surface); border: 1px solid var(--border);
+    font-size: 13px; line-height: 1.6; color: var(--muted);
+  }
+  .notes strong { color: var(--text); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>🎅 Santa Hat 贴合度与防抖对比监控（test.mp4）</h1>
+      <div class="sub">原素材（7.93s · 1080×1920 竖屏）vs 修复后圣诞帽贴合效果 · 支持三路同步播放 / 慢放 / 逐帧拖动检查</div>
+    </div>
+    <div class="nav-links">
+      <a href="/christmas-tracers">🎄 12 款圣诞展示页</a>
+      <a href="/try-tracer">🎾 在线体验页</a>
+    </div>
+  </header>
+
+  <div class="controls">
+    <button class="primary" id="playBtn">⏸ 暂停</button>
+    <button id="replayBtn">↺ 同步重播</button>
+    <button data-rate="1" class="active">1.0x</button>
+    <button data-rate="0.5">0.5x</button>
+    <button data-rate="0.25">0.25x</button>
+    <button id="stepBack">◀ -1帧</button>
+    <button id="stepFwd">+1帧 ▶</button>
+    <div class="scrubber">
+      <input type="range" id="seek" min="0" max="7.93" step="0.033" value="0" />
+      <span class="time-label" id="timeLabel">0.00s / 7.93s</span>
+    </div>
+  </div>
+
+  <div class="grid">
+    <article class="card">
+      <div class="card-head">
+        <span>1. 原素材（Original）</span>
+        <span class="tag">对照组</span>
+      </div>
+      <video id="v0" src="/assets/santa-hat-qa/original.mp4" autoplay loop muted playsinline></video>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <span>2. 戴圣诞帽（修复后 · 贴合头顶）</span>
+        <span class="tag ok">🎅 防抖 + 真实头宽比例</span>
+      </div>
+      <video id="v1" src="/assets/santa-hat-qa/santa_hat_only.mp4" autoplay loop muted playsinline></video>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <span>3. 戴圣诞帽 + 场景飘雪</span>
+        <span class="tag ok">🎅 + ❄️ 叠加效果</span>
+      </div>
+      <video id="v2" src="/assets/santa-hat-qa/santa_hat_snow.mp4" autoplay loop muted playsinline></video>
+    </article>
+  </div>
+
+  <div class="notes">
+    <strong>本次修复要点：</strong>
+    ① 修复帽宽二次放大导致帽子盖住整颗头的 Bug（帽檐总宽精准收敛至真实头宽的 <strong>1.14×</strong>，稳贴头顶帽冠，不再遮脸或盖肩）；
+    ② 逐行扫描头肩边界，自动跳过挥拍经过头顶的细球拍像素，并在白帽与白网融合时用肩顶高度自动推算头顶；
+    ③ 全片中位数头宽锁定 + 9 帧中值去噪 + 双向高斯零延迟平滑，消除闪烁与抖动。线上 <code>/try-tracer</code> 与 iOS 端已同步采用该比例规范。
+  </div>
+</div>
+
+<script>
+  const vids = [document.getElementById('v0'), document.getElementById('v1'), document.getElementById('v2')];
+  const playBtn = document.getElementById('playBtn');
+  const seek = document.getElementById('seek');
+  const timeLabel = document.getElementById('timeLabel');
+  let playing = true;
+
+  function syncTime(t) {
+    vids.forEach(v => { v.currentTime = Math.max(0, Math.min(v.duration || 7.93, t)); });
+  }
+  playBtn.onclick = () => {
+    playing = !playing;
+    vids.forEach(v => playing ? v.play() : v.pause());
+    playBtn.textContent = playing ? '⏸ 暂停' : '▶ 播放';
+  };
+  document.getElementById('replayBtn').onclick = () => {
+    syncTime(0);
+    playing = true;
+    vids.forEach(v => v.play());
+    playBtn.textContent = '⏸ 暂停';
+  };
+  document.querySelectorAll('[data-rate]').forEach(btn => {
+    btn.onclick = () => {
+      const r = parseFloat(btn.dataset.rate);
+      vids.forEach(v => v.playbackRate = r);
+      document.querySelectorAll('[data-rate]').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    };
+  });
+  function step(delta) {
+    playing = false;
+    vids.forEach(v => v.pause());
+    playBtn.textContent = '▶ 播放';
+    syncTime(vids[0].currentTime + delta);
+  }
+  document.getElementById('stepBack').onclick = () => step(-1 / 30);
+  document.getElementById('stepFwd').onclick = () => step(1 / 30);
+  seek.oninput = () => syncTime(parseFloat(seek.value));
+  setInterval(() => {
+    const t = vids[0].currentTime || 0;
+    const d = vids[0].duration || 7.93;
+    seek.max = d.toFixed(2);
+    if (document.activeElement !== seek) seek.value = t.toFixed(3);
+    timeLabel.textContent = `${t.toFixed(2)}s / ${d.toFixed(2)}s`;
+  }, 80);
+</script>
+</body>
+</html>
